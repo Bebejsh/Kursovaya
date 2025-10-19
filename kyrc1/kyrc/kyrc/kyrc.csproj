@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CDBE0B95-424F-4535-9D93-C8508469038D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>kyrc</RootNamespace>
+    <AssemblyName>kyrc</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image.psd %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BrxG.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Fw3P.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\33sc.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ZF6W.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\1.gif" />
+    <None Include="Resources\win.wav" />
+    <None Include="Resources\boost1.gif" />
+    <None Include="Resources\11111111111.png" />
+    <None Include="Resources\111111111111.png" />
+    <None Include="Resources\boost.wav" />
+    <Content Include="Resources\bottomp.gif" />
+    <None Include="Resources\heart.gif" />
+    <None Include="Resources\heart2.gif" />
+    <None Include="Resources\coins.bmp" />
+    <None Include="Resources\coin.wav" />
+    <Content Include="Resources\eatghost.gif" />
+    <None Include="Resources\heart - Копировать.gif" />
+    <None Include="Resources\fail.wav" />
+    <Content Include="Resources\leftp.gif" />
+    <Content Include="Resources\rightp.gif" />
+    <Content Include="Resources\topp.gif" />
+    <None Include="Resources\41.gif" />
+    <None Include="Resources\31.gif" />
+    <None Include="Resources\21.gif" />
+    <None Include="Resources\555551.png" />
+    <None Include="Resources\BrxG1.gif" />
+    <None Include="Resources\YMXv.gif" />
+    <None Include="Resources\N0f.gif" />
+    <None Include="Resources\55555.png" />
+    <None Include="Resources\123443114.png" />
+    <None Include="Resources\12342314.png" />
+    <None Include="Resources\123423141.png" />
+    <None Include="Resources\1234431141.png" />
+    <None Include="Resources\12344444.png" />
+    <None Include="Resources\1234431142.png" />
+    <None Include="Resources\123423142.png" />
+    <None Include="Resources\1234431143.png" />
+    <None Include="Resources\123423143.png" />
+    <None Include="Resources\11.gif" />
+    <Content Include="Resources\2.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
